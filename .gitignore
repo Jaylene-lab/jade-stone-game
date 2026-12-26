@@ -1,0 +1,20 @@
+# 依赖与构建产物（GitHub Actions 会重新安装、重新构建）
+node_modules/
+dist/
+
+# 本地存档与调试文件，绝不进仓库
+app.db
+app.db-*
+*.db
+*.sqlite
+audits/
+blobs/
+
+# 工具缓存与系统文件
+.vite/
+*.tsbuildinfo
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
