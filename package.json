@@ -1,0 +1,33 @@
+{
+  "name": "jade-stone-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "开石小游戏：赌石擦石、鉴石、雕刻、博物馆与图鉴收集，打开链接就能玩。",
+  "homepage": "https://jaylene-lab.github.io/jade-stone-game/",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.100.10",
+    "lucide-react": "^0.469.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.2.0",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.6.3",
+    "vite": "^7.3.8"
+  }
+}

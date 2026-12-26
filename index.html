@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="开石小游戏：赌石擦石、看皮壳打灯开窗鉴石、雕刻造型、博物馆收藏与图鉴收集的免费小游戏，打开链接就能玩，存档保存在浏览器里。"
+    />
+    <meta name="theme-color" content="#0a241b" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>开石小游戏</title>
+    <!-- 加载画面在 JS 到达之前就画出来，打开游戏永远不会是一片空白。
+         React 首次渲染会替换掉这里的内容。 -->
+    <style>
+      html, body { margin: 0; padding: 0; background: #eef3ec; }
+      .boot-splash {
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        font-family: "PingFang SC", "Hiragino Sans GB", system-ui, sans-serif;
+        color: #5f7a6c;
+      }
+      .boot-ring {
+        width: 44px;
+        height: 44px;
+        border-radius: 9999px;
+        border: 4px solid #cfdcc9;
+        border-top-color: #0e9f6e;
+        animation: boot-spin 0.9s linear infinite;
+      }
+      .boot-text { font-size: 15px; }
+      .boot-slow {
+        font-size: 13px;
+        opacity: 0;
+        animation: boot-slow-in 0.6s ease 6s forwards;
+      }
+      @keyframes boot-spin { to { transform: rotate(360deg); } }
+      @keyframes boot-slow-in { to { opacity: 1; } }
+      @media (prefers-color-scheme: dark) {
+        html, body { background: #07160f; }
+        .boot-splash { color: #93ac9d; }
+        .boot-ring { border-color: #21402f; border-top-color: #17b57e; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .boot-ring { animation: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot-splash" role="status" aria-label="正在加载开石小游戏">
+        <div class="boot-ring" aria-hidden="true"></div>
+        <div class="boot-text">正在布置切石台…</div>
+        <div class="boot-slow">网络慢的话稍等一下，马上就好</div>
+      </div>
+    </div>
+    <script type="module" src="./src/main.tsx"></script>
+  </body>
+</html>
